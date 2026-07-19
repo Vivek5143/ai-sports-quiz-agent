@@ -1,0 +1,49 @@
+# Cricket Knowledge Base
+
+## History
+Cricket originated in England and became widely popular across the British Commonwealth. Test cricket is the longest traditional format, played over five days. One Day Internationals (ODIs) were introduced in the 1970s, and Twenty20 (T20) cricket emerged in the early 2000s as a shorter, faster format.
+
+The International Cricket Council (ICC) is the global governing body of cricket. The ICC Cricket World Cup is the premier ODI tournament, first held in 1975.
+
+## Rules
+A cricket team has eleven players. The game is played between two teams who bat and bowl in innings. The objective of the batting team is to score runs; the bowling team tries to dismiss batsmen and limit runs.
+
+An over consists of six legal deliveries bowled by one bowler. A batsman can be dismissed in several ways including bowled, caught, leg before wicket (LBW), run out, and stumped.
+
+In Test cricket, each team can bat twice (two innings). In ODIs, each team bats one innings of 50 overs. In T20, each team bats one innings of 20 overs.
+
+## Major Tournaments
+The ICC Cricket World Cup is held approximately every four years for ODIs. Australia has won the ODI World Cup multiple times, including titles in 1987, 1999, 2003, 2007, and 2023.
+
+The ICC T20 World Cup is the leading global T20 tournament. India won the inaugural T20 World Cup in 2007.
+
+The Ashes is a famous Test cricket series played between England and Australia. The Border-Gavaskar Trophy is contested between India and Australia in Test cricket.
+
+The Indian Premier League (IPL) is one of the most popular domestic T20 leagues in the world, featuring franchise teams and international stars.
+
+## Records
+Sachin Tendulkar holds the record for most runs in international cricket across formats. He is the only player to score 100 international centuries.
+
+Muttiah Muralitharan holds the record for most wickets in Test cricket with 800 wickets.
+
+Brian Lara holds the record for the highest individual Test score of 400 not out, scored against England in 2004.
+
+The highest team total in Test cricket is 952 runs for 6 declared by Sri Lanka against India in 1997.
+
+## Players
+Sachin Tendulkar is widely regarded as one of cricket's greatest batsmen and represented India internationally from 1989 to 2013.
+
+Sir Donald Bradman is considered the greatest Test batsman, with a Test batting average of 99.94.
+
+Virat Kohli is one of modern cricket's leading batsmen and former captain of India across formats.
+
+Shane Warne was one of the greatest leg-spin bowlers, taking 708 Test wickets for Australia.
+
+## Teams
+India, Australia, England, Pakistan, South Africa, New Zealand, Sri Lanka, West Indies, Bangladesh, and Afghanistan are prominent full-member ICC nations.
+
+Australia has been historically dominant in World Cup tournaments. The West Indies won the first two ODI World Cups in 1975 and 1979.
+
+England won their first ODI World Cup in 2019 on home soil, defeating New Zealand in a dramatic final at Lord's.
+
+The Marylebone Cricket Club (MCC) at Lord's in London is known as the "Home of Cricket."
